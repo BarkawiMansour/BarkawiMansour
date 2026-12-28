@@ -93,14 +93,6 @@ I work where **geospatial science**, **artificial intelligence** and **sustainab
   </tr>
 </table>
 
-<div align="center">
-
-*AgriSTAT AI crop detection, Deep Learning Indaba 2025*
-
-[**Request a demo of any platform →**](https://geomindsafrica.com/contact/)
-
-</div>
-
 ---
 
 ## 🧭 Expertise
