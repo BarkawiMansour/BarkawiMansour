@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,100:1F6FEB&height=200&section=header&text=Dr.%20Barkawi%20MANSOUR&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=GeoAI%20%E2%80%A2%20Earth%20Observation%20%E2%80%A2%20GIS&descAlignY=58&descSize=18" width="100%" alt="Dr. Barkawi MANSOUR: GeoAI, Earth Observation, GIS" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,100:1F6FEB&height=200&section=header&text=Dr.%20Barkawi%20MANSOUR&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=GeoAI%20%E2%80%A2%20Earth%20Observation%20%E2%80%A2%20GIS&descAlignY=58&descSize=18" width="100%" alt="Dr. Barkawi MANSOUR: GeoAI, Earth Observation, GIS, Remote sensing" />
 
 ### Founder & CEO, [GeoMinds Africa](https://geomindsafrica.com/) · PhD in Remote Sensing & GeoAI
 
-*Turning satellite data and artificial intelligence into decisions for African agriculture, water and cities.*
+*Turning satellite data and artificial intelligence into decisions for African agriculture, water and ressources.*
 
 [![Website](https://img.shields.io/badge/GeoMinds_Africa-0B6E4F?style=for-the-badge&logo=googleearth&logoColor=white)](https://geomindsafrica.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://ma.linkedin.com/in/dr-barkawi-mansour)
