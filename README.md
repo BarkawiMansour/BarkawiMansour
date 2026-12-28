@@ -22,12 +22,12 @@
 
 ## 🌍 About
 
-I work where **geospatial science**, **artificial intelligence** and **sustainable development** meet, across **Niger, Senegal, Morocco and Togo**. At **GeoMinds Africa**, I design AI-powered spatial platforms and decision-support tools for precision agriculture, climate resilience and smart urban planning.
+I work where **geospatial science**, **artificial intelligence** and **sustainable development** meet, across **Africa and belong**. At **GeoMinds Africa**, I design AI-powered spatial platforms and decision-support tools for precision agriculture, climate resilience and smart urban planning.
 
-- 🔭 **Building:** Earth Observation and AI platforms for agriculture and hydrology
+- 🔭 **Building:** Earth Observation and AI platforms for sustainable development
 - 🌱 **Leading:** SIATeG / IndabaX Niger (Lead Organizer) · SGAC Niger (National Point of Contact)
 - 🏆 **Recognized by:** UNDP AgriInnovation (Winner) · AEOC (Awardee) · AESPP Business Innovation Programme (Cohort)
-- 💬 **Ask me about:** GeoAI, remote sensing, computer vision, spatial data science, early warning systems
+- 💬 **Ask me about:** GeoAI, remote sensing, GIS, computer vision, spatial data science, early warning systems, Machine Learning, Deep Learning
 
 ---
 
