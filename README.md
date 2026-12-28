@@ -1,62 +1,195 @@
 <div align="center">
-  <h1>Hi there, I'm Dr. Barkawi MANSOUR 👋</h1>
-  <h3>Founder & CEO @ GeoMinds Africa | GeoAI, Earth Observation & GIS Expert</h3>
-  <p><em>Scientist • Tech Entrepreneur • Spatial Leader • International Speaker</em></p>
 
-  <p>
-    <a href="https://linkedin.com"><img src="https://shields.io" alt="LinkedIn"/></a>
-    <a href="https://researchgate.net"><img src="https://shields.io" alt="ResearchGate"/></a>
-    <a href="https://orcid.org"><img src="https://shields.io" alt="ORCID"/></a>
-    <a href="https://blogspot.com"><img src="https://shields.io" alt="Blog"/></a>
-  </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D2E,100:1F6FEB&height=200&section=header&text=Dr.%20Barkawi%20MANSOUR&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=GeoAI%20%E2%80%A2%20Earth%20Observation%20%E2%80%A2%20GIS&descAlignY=58&descSize=18" width="100%" alt="Dr. Barkawi MANSOUR: GeoAI, Earth Observation, GIS" />
+
+### Founder & CEO, [GeoMinds Africa](https://geomindsafrica.com/) · PhD in Remote Sensing & GeoAI
+
+*Turning satellite data and artificial intelligence into decisions for African agriculture, water and cities.*
+
+[![Website](https://img.shields.io/badge/GeoMinds_Africa-0B6E4F?style=for-the-badge&logo=googleearth&logoColor=white)](https://geomindsafrica.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://ma.linkedin.com/in/dr-barkawi-mansour)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=E0KDQDAAAAAJ&hl=en)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Mamane-Barkawi-Mansour-Badamassi)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-4716-1384)
+
+[![YouTube](https://img.shields.io/badge/YouTube-GeoAI_Education-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@GeoAIEducation)
+[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://barkawimansour.blogspot.com/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/barkawi.mansour/)
+
 </div>
 
 ---
 
-### 🌍 About Me
+## 🌍 About
 
-I bridge the gap between **Geospatial Science**, **Artificial Intelligence (GeoAI)**, and **Sustainable Development** across Africa (Niger, Senegal, Morocco, Togo). Through **GeoMinds Africa**, I design decision-support tools and AI-powered spatial platforms for precision agriculture, climate resilience, and smart urban planning.
+I work where **geospatial science**, **artificial intelligence** and **sustainable development** meet, across **Niger, Senegal, Morocco and Togo**. At **GeoMinds Africa**, I design AI-powered spatial platforms and decision-support tools for precision agriculture, climate resilience and smart urban planning.
 
-- 🔭 **Currently leading:** AI & Earth Observation platforms for crop monitoring (**Agri-AI**) and hydrological analysis (**HydroAI**).
-- 🌱 **Ecosystem Leadership:** Lead Organizer of **SIATeG / IndabaX Niger** & National Point of Contact for **SGAC Niger**.
-- 🏆 **Honors & Awards:** UNDP AgriInnovation Winner • AEOC Awardee • AESPP BIP Cohort.
-- 💬 **Ask me about:** GeoAI, Remote Sensing, Computer Vision (YOLO), FastAPI, Spatial Data Science, and Early Warning Systems.
-
----
-
-### 🛠️ Tech Stack & Geospatial Tools
-
-**AI, Machine Learning & Vision**
-![Python](https://shields.io)
-![PyTorch](https://shields.io)
-![TensorFlow](https://shields.io)
-![YOLOv8](https://shields.io)
-
-**Geospatial & Earth Observation**
-![GeoPandas](https://shields.io)
-![Rasterio](https://shields.io)
-![QGIS](https://shields.io)
-![Google Earth Engine](https://shields.io)
-
-**Backend & Deployment**
-![FastAPI](https://shields.io)
-![Hugging Face](https://shields.io)
-![Git](https://shields.io)
+- 🔭 **Building:** Earth Observation and AI platforms for agriculture and hydrology
+- 🌱 **Leading:** SIATeG / IndabaX Niger (Lead Organizer) · SGAC Niger (National Point of Contact)
+- 🏆 **Recognized by:** UNDP AgriInnovation (Winner) · AEOC (Awardee) · AESPP Business Innovation Programme (Cohort)
+- 💬 **Ask me about:** GeoAI, remote sensing, computer vision, spatial data science, early warning systems
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Flagship Platforms
+
+> Four GeoMinds Africa products taking satellite, drone and smartphone data to field decisions. 🔒 Source code is private.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌾 GonaAPP</h3>
+      <p><code>🔒 Private</code> · Web application</p>
+      <p><b>Precision agriculture from space.</b> Combines AI with more than 40 years of satellite archives (1980 to today) to guide farm management.</p>
+      <ul>
+        <li>Monitoring of plot development and seedling emergence</li>
+        <li>Soil fertility mapping and nitrogen deficiency detection</li>
+        <li>Crop water stress and field soil moisture</li>
+      </ul>
+      <p><code>GeoAI</code> <code>Earth Observation</code> <code>AgTech</code></p>
+      <p><a href="https://geomindsafrica.com/apps/"><b>Product page →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💧 HydroAI</h3>
+      <p><code>🔒 Private</code> · Interactive web application</p>
+      <p><b>Watershed analysis in one click,</b> from digital terrain models and satellite data.</p>
+      <ul>
+        <li>Delineation of basins, sub-basins and stream networks (Strahler order)</li>
+        <li>Morphometrics: Gravelius index, slope, drainage density, Kirpich time of concentration</li>
+        <li>Climate, land cover, topography and population summary</li>
+        <li>GeoJSON, GeoTIFF and PDF report exports</li>
+      </ul>
+      <p><code>Hydrology</code> <code>GeoAI</code> <code>WebGIS</code></p>
+      <p><a href="https://geomindsafrica.com/app/hydroai/"><b>Open the app →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AgriAI Advisory</h3>
+      <p><code>🔒 Private</code> · Mobile and web application</p>
+      <p><b>An AI agronomist in your pocket:</b> diagnoses crop diseases from a single field photo.</p>
+      <ul>
+        <li>Instant disease identification by image analysis</li>
+        <li>Preventive and curative advice, biological and chemical</li>
+        <li>Multilingual conversational agent, including local languages</li>
+        <li>7-day weather bulletins and agricultural insurance tools</li>
+      </ul>
+      <p><code>Computer Vision</code> <code>LLM</code> <code>Smart Farming</code></p>
+      <p><a href="https://geomindsafrica.com/apps/"><b>Product page →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 AgriSTAT</h3>
+      <p><code>🔒 Private</code> · Mobile application, 100% offline</p>
+      <p><b>Count the harvest before it happens,</b> for farmers, cooperatives and agricultural insurers.</p>
+      <ul>
+        <li>Automatic crop detection and counting (cabbage, watermelon, pineapple)</li>
+        <li>Works with smartphone and drone imagery</li>
+        <li>Real-time production estimates</li>
+        <li>Revenue simulation in local currency</li>
+      </ul>
+      <p><code>Deep Learning</code> <code>UAV</code> <code>Precision Ag</code></p>
+      <p><a href="https://www.youtube.com/watch?v=7uvm9EMbXdo"><b>Watch the demo →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+### 🎬 See AgriSTAT in action
+
+<a href="https://www.youtube.com/watch?v=7uvm9EMbXdo">
+  <img src="https://img.youtube.com/vi/7uvm9EMbXdo/hqdefault.jpg" width="480" alt="Watch the AgriSTAT demo, Deep Learning Indaba 2025" />
+</a>
+
+*AgriSTAT AI crop detection, Deep Learning Indaba 2025*
+
+[**Request a demo of any platform →**](https://geomindsafrica.com/contact/)
+
+</div>
+
+---
+
+## 🧭 Expertise
+
+| Area | What I deliver |
+| :--- | :--- |
+| 🛰️ **Earth Observation** | Multi-sensor satellite time series, vegetation and drought monitoring |
+| 🌾 **Agriculture & Food Security** | Crop monitoring, disease detection, yield estimation |
+| 💧 **Water & Climate** | Watershed analysis, hydrology, early warning systems |
+| 🏙️ **Urban & WebGIS** | Urban addressing, spatial portals, decision-support tools |
+| 🎓 **Training & Outreach** | Courses and webinars through [GeoAI Education](https://www.youtube.com/@GeoAIEducation), international speaking |
+
+---
+
+## 📂 Open-Source Projects
 
 | Project | Description | Domain |
 | :--- | :--- | :--- |
-| **[YOLOv8-Cabbage-detect-count](https://github.com)** | Automated crop detection and counting using Computer Vision for precision agriculture. | `GeoAI` • `Computer Vision` |
-| **[portail-adressage-niamey](https://github.com)** | Web GIS portal for urban addressing and spatial management in Niamey, Niger. | `WebGIS` • `Smart City` |
-| **[ioainiger](https://github.com)** | Registration and management platform for the International Olympiad in AI (Niger). | `AI Education` • `Python` |
-| **[Hackathon](https://github.com)** | Data science and geospatial modeling notebooks developed during AI hackathons. | `Data Science` • `Jupyter` |
+| 🥬 **[YOLOv8 Cabbage Detection & Counting](https://github.com/BarkawiMansour/YOLOv8-Cabbage-detect-count)** | Detection, localization and counting of cabbages from aerial and field imagery to support yield estimation. | `Computer Vision` `Precision Agriculture` |
+| 🗺️ **[Portail d'Adressage, Niamey](https://github.com/BarkawiMansour/portail-adressage-niamey)** | Web GIS platform to manage, visualize and search urban addresses in Niamey, Niger. | `WebGIS` `Smart City` |
+| 🎓 **[IOAI Niger](https://github.com/BarkawiMansour/ioainiger)** | Registration platform for Niger's participation in the International Olympiad in AI. | `AI Education` `Python` |
+| 🧪 **[Hackathon](https://github.com/BarkawiMansour/Hackathon)** | Data science and geospatial modeling notebooks developed during AI hackathons. | `Data Science` `Jupyter` |
+
+---
+
+## 📚 Selected Research
+
+- **[AI & Drone-Driven Solution to Improve Crop Yield via Precise Pest Control](https://ijcai.org/proceedings_aai4g/2024/5)** (IJCAI, 2024)
+- **[Using Multisensor Earth Observation Data to Understand the Development of the Kourtéré Kori Alluvial Fan and Its Impact on the Hydrology of the Niger River](https://www.tandfonline.com/doi/full/10.1080/00330124.2023.2183415)** (*The Professional Geographer*, 2023)
+- **[Interannual MODIS NDVI Dynamics of the Grazing Areas Under Variable Precipitation in Northern Sahel](https://onlinelibrary.wiley.com/doi/10.1111/aje.70191)** (*African Journal of Ecology*)
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,fastapi,postgres,docker,git,github,js,html,css,linux&perline=7" alt="Python, PyTorch, TensorFlow, OpenCV, scikit-learn, FastAPI, PostgreSQL, Docker, Git, GitHub, JavaScript, HTML, CSS, Linux" />
+
+<br/><br/>
+
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=flat-square&logo=googleearthengine&logoColor=white)
+![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=geopandas&logoColor=white)
+![Rasterio](https://img.shields.io/badge/Rasterio-3B6E8F?style=flat-square)
+![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+</div>
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BarkawiMansour&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BarkawiMansour&theme=github" alt="Contribution overview" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BarkawiMansour&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BarkawiMansour&theme=github" alt="GitHub statistics" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BarkawiMansour&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BarkawiMansour&theme=github" alt="Languages by repository" />
+</picture>
+
+</div>
 
 ---
 
 <div align="center">
-  <img src="https://vercel.app" height="165" alt="GitHub Stats" />
-  <img src="https://vercel.app" height="165" alt="Top Languages" />
+
+**Open to research collaborations, partnerships and speaking invitations.**
+
+[Get in touch through GeoMinds Africa →](https://geomindsafrica.com/contact/)
+
 </div>
