@@ -95,12 +95,6 @@ I work where **geospatial science**, **artificial intelligence** and **sustainab
 
 <div align="center">
 
-### 🎬 See AgriSTAT in action
-
-<a href="https://www.youtube.com/watch?v=7uvm9EMbXdo">
-  <img src="https://img.youtube.com/vi/7uvm9EMbXdo/hqdefault.jpg" width="480" alt="Watch the AgriSTAT demo, Deep Learning Indaba 2025" />
-</a>
-
 *AgriSTAT AI crop detection, Deep Learning Indaba 2025*
 
 [**Request a demo of any platform →**](https://geomindsafrica.com/contact/)
